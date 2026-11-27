@@ -3,6 +3,7 @@
     --secondary-color: #62B6CB;
     --accent1-color: #CAE9FF;
     --accent2-color: #5FA8D3;
+    --white-color: #FFFFFF;
 
     --heading-font: Arial, sans-serif;
     --body-font: Helvetica, sans-serif;
@@ -78,7 +79,7 @@ header nav {
 header nav a {
     text-decoration: none;
     padding: 10px;
-    color: #1B4965;
+    color: var(--primary-color);
 }
 
 h1,
@@ -120,7 +121,7 @@ h1 {
     text-align: center;
     opacity: 0.7;
     background-color: var(--accent1-color);
-    color: #fff;
+    color: var(--primary-color);
 }
 
 .hero article {
@@ -191,6 +192,7 @@ main > h1 {
 }
 
 /* GOOGLE MAP STYLING */
+
 .map {
     width: 100%;
 }
@@ -204,11 +206,12 @@ main > h1 {
 }
 
 /* CONTACT FORM */
+
 .contact-form {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    background-color: white;
+    background-color: var(--white-color);
     padding: 20px;
     border: 1px solid var(--primary-color);
     border-radius: 5px;
@@ -270,7 +273,7 @@ main > h1 {
 .contact-form button {
     padding: 12px;
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white-color);
     border: none;
     border-radius: 5px;
     font-size: 16px;
@@ -283,11 +286,12 @@ main > h1 {
 }
 
 /* EMPLOYEE PROFILES */
+
 .employee-section {
     margin: 25px 10px;
     padding: 20px;
     border: 2px solid var(--primary-color);
-    background-color: white;
+    background-color: var(--white-color);
 }
 
 .employee-section h2 {
@@ -318,6 +322,7 @@ main > h1 {
 }
 
 /* MOBILE RESPONSIVENESS */
+
 @media screen and (max-width: 650px) {
 
     header,
