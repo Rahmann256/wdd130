@@ -31,7 +31,6 @@ header {
     display: grid;
     grid-template-columns: 1fr 2fr;
     align-items: center;
-
 }
 
 .history {
@@ -80,7 +79,6 @@ header nav a {
     text-decoration: none;
     padding: 10px;
     color: #1B4965;
-
 }
 
 h1,
@@ -192,11 +190,20 @@ main > h1 {
     margin: 20px 10px;
 }
 
-.map iframe {
+/* GOOGLE MAP STYLING */
+.map {
     width: 100%;
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
     border: 2px solid var(--primary-color);
 }
 
+/* CONTACT FORM */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -275,6 +282,7 @@ main > h1 {
     background-color: #123247;
 }
 
+/* EMPLOYEE PROFILES */
 .employee-section {
     margin: 25px 10px;
     padding: 20px;
@@ -309,6 +317,7 @@ main > h1 {
     color: var(--primary-color);
 }
 
+/* MOBILE RESPONSIVENESS */
 @media screen and (max-width: 650px) {
 
     header,
