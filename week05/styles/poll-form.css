@@ -1,0 +1,145 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #234e70;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+/* Main */
+main {
+    padding: 30px 15px;
+}
+
+/* Form */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: white;
+    display: grid;
+    gap: 20px;
+}
+
+/* Fieldsets */
+fieldset {
+    display: grid;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+/* Legend */
+legend {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #234e70;
+    padding: 0 8px;
+}
+
+/* Form items */
+.form-item {
+    display: grid;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Wide labels */
+.label-wide {
+    grid-template-columns: 3fr 1fr;
+    margin-bottom: 5px;
+}
+
+/* Narrow labels */
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+    margin-bottom: 5px;
+}
+
+/* Form elements */
+label,
+input,
+button,
+select,
+textarea {
+    font-family: Arial, sans-serif;
+}
+
+label {
+    text-align: right;
+    padding-right: 10px;
+}
+
+/* Inputs, select and textarea */
+input,
+select,
+textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    vertical-align: bottom;
+    justify-self: start;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Button */
+button {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #234e70;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163750;
+}
+
+button:focus-visible {
+    outline: 3px solid #f0a500;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #234e70;
+    color: white;
+    margin-top: 20px;
+}
