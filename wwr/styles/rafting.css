@@ -17,6 +17,21 @@
     box-sizing: border-box;
 }
 
+/* FONT VARIABLES */
+
+body {
+    font-family: var(--body-font);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font);
+}
+
 /* HERO SECTION - ABOUT PAGE */
 
 .hero {
