@@ -1,3 +1,67 @@
+:root {
+    --primary-color: #1B4965;
+    --secondary-color: #62B6CB;
+    --accent1-color: #CAE9FF;
+    --accent2-color: #5FA8D3;
+    --white-color: #FFFFFF;
+
+    --heading-font: Arial, sans-serif;
+    --body-font: Helvetica, sans-serif;
+}
+
+/* UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HERO SECTION - ABOUT PAGE */
+
+.hero {
+    position: relative;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.hero > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: var(--accent1-color);
+    padding: 18px;
+    opacity: 0.9;
+}
+
+.hero article {
+    position: absolute;
+    bottom: 20px;
+    left: 5%;
+    width: 90%;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    overflow: auto;
+}
+
+.hero article img {
+    float: right;
+    width: 150px;
+    height: auto;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* HOME PAGE */
+
 .home-hero {
     position: relative;
     width: 100%;
@@ -53,6 +117,8 @@
     background-color: #123247;
 }
 
+/* NEWSLETTER SECTION */
+
 .newsletter-section {
     text-align: center;
     background-color: var(--secondary-color);
@@ -95,6 +161,8 @@
     cursor: pointer;
 }
 
+/* HOME CONTENT */
+
 .home-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -123,6 +191,8 @@
     padding: 10px;
     color: var(--primary-color);
 }
+
+/* HOME CALLOUT AND TRIPS CONTACT */
 
 .home-callout,
 .trips-contact {
@@ -192,6 +262,8 @@
     margin: 8px 0;
 }
 
+/* TRIPS TABLE */
+
 .trip-table-section {
     margin: 30px 10px;
     text-align: center;
@@ -222,6 +294,14 @@
 
 .trip-table tr:nth-child(even) {
     background-color: var(--accent1-color);
+}
+
+/* SOCIAL MEDIA AND NAVIGATION LINKS */
+
+.socialmedia a,
+nav a,
+footer a {
+    text-decoration: none;
 }
 
 /* RESPONSIVE DESIGN */
@@ -270,5 +350,12 @@
 
     .trips-hero h1 {
         font-size: 22px;
+    }
+
+    .hero article {
+        position: relative;
+        width: 100%;
+        left: 0;
+        bottom: 0;
     }
 }
